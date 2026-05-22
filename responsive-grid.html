@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ECF2F7;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        section#container {
+            width: 90%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        section.container > div {
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .header i {
+            font-size: 50px;
+        }
+
+        section.container div:first-child,
+        div:nth-child(5) {
+            grid-column: span 2;
+        }
+
+        section.container h1,
+        h2,
+        strong {
+            font-size: 20px;
+        }
+
+        section.container div h2 {
+            margin: 10px 0;
+        }
+
+        section.container div:nth-child(3) {
+            grid-row: span 2;
+        }
+
+        section.container > div:first-child {
+            background-color: #733FC7;
+            color: white;
+        }
+
+        section.container > div:nth-child(2) {
+            background-color: #49556A;
+            color: white;
+        }
+
+        section.container div:nth-child(3) {
+            background-color: #FFFFFF;
+        }
+
+        section.container div:nth-child(4) {
+            background-color: #FFFFFF;
+        }
+
+        section.container div:nth-child(5) {
+            background-color: #19202E;
+            color: white;
+        }
+
+        section.container div:nth-child(6) {
+            background-color: pink;
+        }
+
+        section.container div:nth-child(7) {
+            background-color: purple;
+        }
+
+        section.container div:nth-child(8) {
+            background-color: brown;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            section#container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            section.container div:first-child,
+            div:nth-child(5) {
+                grid-column: span 2;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section#container {
+                grid-template-columns: 1fr;
+            }
+
+            section.container div:first-child,
+            div:nth-child(5),
+            div:nth-child(3) {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section id="container" class="container">
+        <div>
+            <div class="header">
+                <i class="fa-solid fa-circle-user"></i>
+                <div>
+                    <h1>Akinola Seun</h1>
+                    <strong>Fullstack Dev</strong>
+                </div>
+            </div>
+            <h2>I received a job offer mid-course, and the subjects I learned were current.</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente voluptates pariatur quia accusantium distinctio non eos illum! Tenetur aut natus porro nemo a omnis iste laboriosam iure autem, quidem optio.</p>
+        </div>
+        <div>
+            <div class="header">
+                <i class="fa-solid fa-circle-user"></i>
+                <div>
+                    <h1>Akinola Seun</h1>
+                    <strong>Fullstack Dev</strong>
+                </div>
+            </div>
+            <h2>I received a job offer mid-course, and the subjects I learned were current.</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div>
+            <div class="header">
+                <i class="fa-solid fa-circle-user"></i>
+                <div>
+                    <h1>Akinola Seun</h1>
+                    <strong>Fullstack Dev</strong>
+                </div>
+            </div>
+            <h2>I received a job offer mid-course, and the subjects I learned were current.</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente voluptates pariatur quia accusantium distinctio non eos illum! Tenetur aut natus porro nemo a omnis iste laboriosam iure autem, quidem optio.</p>
+        </div>
+        <div>
+            <div class="header">
+                <i class="fa-solid fa-circle-user"></i>
+                <div>
+                    <h1>Akinola Seun</h1>
+                    <strong>Fullstack Dev</strong>
+                </div>
+            </div>
+            <h2>I received a job offer mid-course, and the subjects I learned were current.</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div>
+            <div class="header">
+                <i class="fa-solid fa-circle-user"></i>
+                <div>
+                    <h1>Akinola Seun</h1>
+                    <strong>Fullstack Dev</strong>
+                </div>
+            </div>
+            <h2>I received a job offer mid-course, and the subjects I learned were current.</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente voluptates pariatur quia accusantium distinctio non eos illum! Tenetur aut natus porro nemo a omnis iste laboriosam iure autem, quidem optio.</p>
+        </div>
+    </section>
+</body>
+
+</html>

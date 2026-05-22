@@ -1,0 +1,14 @@
+/* global */
+*{
+ padding: 0;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: url(images/home-background.png);
+    color: white;
+}
+/* head  */
+header{
+    display :flex;
+    
+}
